@@ -1,4 +1,5 @@
 ﻿using C50_GSat_Basics05;
+using System.Drawing;
 
 class Program
 {
@@ -19,10 +20,24 @@ class Program
 
         // yes will compile Because internal means the field be accessed from anywhere within the same solution or project
 
+        //Book book = new Book();
+
+        //Console.WriteLine(book.copiesInStock);
+        #endregion
+
+        #region Question3
+       // Add a public string Title; field to Book.Set it and print it from Main.
+
         Book book = new Book();
 
-        Console.WriteLine(book.copiesInStock);
+        book.Title = "Clean Code";
+
+        Console.WriteLine(book.Title);
         #endregion
     }
 
+
+
 }
+
+
