@@ -7,5 +7,7 @@ namespace C50_GSat_Basics05
     public class Book
     {
         private string password ="secret";
+        internal int copiesInStock = 5;
+
     }
 }
