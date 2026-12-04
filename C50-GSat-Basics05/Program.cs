@@ -74,14 +74,25 @@ class Program
         //Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it..
 
 
-        Genre genre = Genre.Fiction;
+        //Genre genre = Genre.Fiction;
 
-        string genreName = genre.ToString();
+        //string genreName = genre.ToString();
 
-        Console.WriteLine(genreName);
+        //Console.WriteLine(genreName);
 
         #endregion
 
+        #region Question8
+        //Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and
+        //print the result.
+
+        string genreText = "Science";
+
+        Genre genre = (Genre)Enum.Parse(typeof(Genre), genreText);
+
+        Console.WriteLine(genre);
+
+        #endregion
 
     }
 
