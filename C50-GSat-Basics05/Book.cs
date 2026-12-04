@@ -10,7 +10,8 @@ namespace C50_GSat_Basics05
         internal int copiesInStock = 5;
 
         public string Title;
-       
+
+        public Genre BookGenre { get; set; }
 
 
 

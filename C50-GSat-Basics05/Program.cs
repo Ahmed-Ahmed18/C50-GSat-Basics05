@@ -26,18 +26,28 @@ class Program
         #endregion
 
         #region Question3
-       // Add a public string Title; field to Book.Set it and print it from Main.
+        // Add a public string Title; field to Book.Set it and print it from Main.
 
+        //Book book = new Book();
+
+        //book.Title = "Clean Code";
+
+        //Console.WriteLine(book.Title);
+        #endregion
+
+        #region Question4
+        //Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,
+        //assign it Genre.Science, and print it.
         Book book = new Book();
 
-        book.Title = "Clean Code";
+        book.BookGenre = Genre.Science;
 
-        Console.WriteLine(book.Title);
+        Console.WriteLine(book.BookGenre);
+
         #endregion
+
     }
 
 
 
 }
-
-
